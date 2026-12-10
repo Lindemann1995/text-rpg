@@ -17,7 +17,6 @@ CSRF_TRUSTED_ORIGINS = [
     'https://dev.api.code-nest.ru',
     'https://api.code-nest.ru',
 ]
-
 INSTALLED_APPS = [
     "onyx_admin",
     'daphne',
@@ -142,11 +141,11 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.yandex.ru'
 EMAIL_PORT = 465
 EMAIL_USE_SSL = True
-EMAIL_HOST_USER = 'artemkalugin1995@yandex.ru'      # <--- Твой адрес
-EMAIL_HOST_PASSWORD = 'vrpigpsgwvrlmjhl'      # <--- Сюда вставь 16-значный пароль из Шага 1
+EMAIL_HOST_USER = ''
+EMAIL_HOST_PASSWORD = ''
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 SERVER_EMAIL = EMAIL_HOST_USER
-ADMINS = [('Linde', 'artemkalugin1995@yandex.ru')] # <--- Куда слать ошибки
+ADMINS = [('', '')]
 
 LOGGING = {
     'version': 1,
